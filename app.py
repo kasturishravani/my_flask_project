@@ -6,7 +6,7 @@ def home():
   <html>
   <head>
    <body>
-   <h1>Hello Rgukt</h2>
+   <h1>Hello Rgukt</>
    </body>
    </head>
    </html> """
